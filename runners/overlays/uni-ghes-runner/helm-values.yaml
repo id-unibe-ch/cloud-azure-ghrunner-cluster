@@ -5,6 +5,9 @@ secretManagement:
       - name: "id-csvcghes-pat"
         value: "github_token"
 
+runnerRotation:
+  enabled: true
+
 github:
   githubConfigUrl: "https://github.unibe.ch/enterprises/university-of-bern"
   githubConfigSecret: "uni-ghes-runner"

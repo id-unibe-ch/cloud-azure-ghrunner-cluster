@@ -7,6 +7,9 @@ secretManagement:
   keyVault:
     name: "kv-id-ghrunner-kv-switze"
 
+runnerRotation:
+  enabled: false
+
 github:
   minRunners: 1
   maxRunners: 10
