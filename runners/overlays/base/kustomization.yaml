@@ -1,5 +1,9 @@
 resources:
   - namespace.yaml
   - helm.yaml
+configMapGenerator:
+  - name: helm-values-common
+    files:
+      - helm-values.yaml
 configurations:
 - kustomizeconfig.yaml
