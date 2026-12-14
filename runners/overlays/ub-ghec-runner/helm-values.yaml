@@ -1,13 +1,7 @@
 ---
 secretManagement:
-  serviceAccountName: "workload"
-  secretProviderClassName: "azure-keyvault-secrets-provider"
-  tenantId: "d400387a-212f-43ea-ac7f-77aa12d7977e"
-  clientId: "3537f78b-6e21-46b6-8400-9731d21f2211"
-
   keyVault:
-    name: "kv-id-ghrunner-kv-switze"
-    objects: 
+    objects:
       - name: "id-cloud-runners-app-id"
         value: "github_app_id"
       - name: "id-cloud-runners-ubunibech-installation-id"
@@ -20,23 +14,3 @@ github:
   githubConfigSecret: "ub-ghec-runner"
   runnerScaleSetName: "ub-runner"
   runnerGroup: "arc-runners"
-
-  minRunners: 1
-  maxRunners: 10
-  containerMode:
-    type: "dind"
-
-  template:
-    spec:
-      containers:
-        - name: runner
-          image: "ghcr.io/id-unibe-ch/cloud-azure-ghrunner-image:main"
-          imagePullPolicy: Always
-          command: ["/home/runner/run.sh"]
-          resources:
-            requests:
-              cpu: "100m"
-              memory: "1Gi"
-            limits:
-              cpu: "1500m"
-              memory: "2Gi"
